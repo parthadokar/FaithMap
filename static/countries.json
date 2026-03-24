@@ -1,0 +1,3688 @@
+{
+  "AFG": {
+    "name": "Afghanistan",
+    "iso3": "AFG",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 99.7,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 38928000,
+    "breakdown": [
+      {
+        "religion": "Islam",
+        "pct": 99.7,
+        "population": 38811216
+      }
+    ]
+  },
+  "ALB": {
+    "name": "Albania",
+    "iso3": "ALB",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 56.7,
+    "contested": false,
+    "region": "Europe",
+    "population": 2838000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 17.0,
+        "population": 482460
+      },
+      {
+        "religion": "Islam",
+        "pct": 56.7,
+        "population": 1609146
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 26.3,
+        "population": 746394
+      }
+    ]
+  },
+  "DZA": {
+    "name": "Algeria",
+    "iso3": "DZA",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 99.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 43851000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 438510
+      },
+      {
+        "religion": "Islam",
+        "pct": 99.0,
+        "population": 43412490
+      }
+    ]
+  },
+  "ARG": {
+    "name": "Argentina",
+    "iso3": "ARG",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 92.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 45196000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 92.0,
+        "population": 41580320
+      },
+      {
+        "religion": "Islam",
+        "pct": 2.0,
+        "population": 903920
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 5.7,
+        "population": 2576172
+      }
+    ]
+  },
+  "ARM": {
+    "name": "Armenia",
+    "iso3": "ARM",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 93.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 2963000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 93.0,
+        "population": 2755590
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 6.5,
+        "population": 192595
+      }
+    ]
+  },
+  "AUS": {
+    "name": "Australia",
+    "iso3": "AUS",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 52.0,
+    "contested": true,
+    "region": "Asia-Pacific",
+    "population": 25499000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 52.0,
+        "population": 13259480
+      },
+      {
+        "religion": "Islam",
+        "pct": 2.6,
+        "population": 662974
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.3,
+        "population": 331487
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 2.4,
+        "population": 611976
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 38.3,
+        "population": 9766116
+      }
+    ]
+  },
+  "AUT": {
+    "name": "Austria",
+    "iso3": "AUT",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 66.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 9006000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 66.0,
+        "population": 5943960
+      },
+      {
+        "religion": "Islam",
+        "pct": 8.0,
+        "population": 720480
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 26.0,
+        "population": 2341560
+      }
+    ]
+  },
+  "AZE": {
+    "name": "Azerbaijan",
+    "iso3": "AZE",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 96.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 10139000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 4.0,
+        "population": 405560
+      },
+      {
+        "religion": "Islam",
+        "pct": 96.0,
+        "population": 9733440
+      }
+    ]
+  },
+  "BHR": {
+    "name": "Bahrain",
+    "iso3": "BHR",
+    "tier": "small",
+    "dominant": "Islam",
+    "dominantPct": 73.7,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 1702000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 9.0,
+        "population": 153180
+      },
+      {
+        "religion": "Islam",
+        "pct": 73.7,
+        "population": 1254374
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 10.0,
+        "population": 170200
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 7.3,
+        "population": 124246
+      }
+    ]
+  },
+  "BGD": {
+    "name": "Bangladesh",
+    "iso3": "BGD",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 90.4,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 164689000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 8.0,
+        "population": 13175120
+      },
+      {
+        "religion": "Islam",
+        "pct": 90.4,
+        "population": 148878856
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.0,
+        "population": 1646890
+      }
+    ]
+  },
+  "BLR": {
+    "name": "Belarus",
+    "iso3": "BLR",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 72.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 9449000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 72.0,
+        "population": 6803280
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.0,
+        "population": 94490
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 27.0,
+        "population": 2551230
+      }
+    ]
+  },
+  "BEL": {
+    "name": "Belgium",
+    "iso3": "BEL",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 57.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 11590000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 57.0,
+        "population": 6606300
+      },
+      {
+        "religion": "Islam",
+        "pct": 5.0,
+        "population": 579500
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 37.7,
+        "population": 4369430
+      }
+    ]
+  },
+  "BOL": {
+    "name": "Bolivia",
+    "iso3": "BOL",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 95.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 11673000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 95.0,
+        "population": 11089350
+      },
+      {
+        "religion": "Folk",
+        "pct": 3.0,
+        "population": 350190
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.9,
+        "population": 221787
+      }
+    ]
+  },
+  "BIH": {
+    "name": "Bosnia and Herzegovina",
+    "iso3": "BIH",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 51.0,
+    "contested": true,
+    "region": "Europe",
+    "population": 3281000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 35.0,
+        "population": 1148350
+      },
+      {
+        "religion": "Islam",
+        "pct": 51.0,
+        "population": 1673310
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 14.0,
+        "population": 459340
+      }
+    ]
+  },
+  "BRA": {
+    "name": "Brazil",
+    "iso3": "BRA",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 88.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 212559000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 88.0,
+        "population": 187051920
+      },
+      {
+        "religion": "Folk",
+        "pct": 2.0,
+        "population": 4251180
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 8.0,
+        "population": 17004720
+      }
+    ]
+  },
+  "BGR": {
+    "name": "Bulgaria",
+    "iso3": "BGR",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 68.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 6948000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 68.0,
+        "population": 4724640
+      },
+      {
+        "religion": "Islam",
+        "pct": 10.0,
+        "population": 694800
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 22.0,
+        "population": 1528560
+      }
+    ]
+  },
+  "BDI": {
+    "name": "Burundi",
+    "iso3": "BDI",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 93.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 11891000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 93.0,
+        "population": 11058630
+      },
+      {
+        "religion": "Islam",
+        "pct": 5.0,
+        "population": 594550
+      },
+      {
+        "religion": "Folk",
+        "pct": 1.0,
+        "population": 118910
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.0,
+        "population": 118910
+      }
+    ]
+  },
+  "KHM": {
+    "name": "Cambodia",
+    "iso3": "KHM",
+    "tier": "medium",
+    "dominant": "Buddhism",
+    "dominantPct": 97.0,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 16719000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 2.0,
+        "population": 334380
+      },
+      {
+        "religion": "Islam",
+        "pct": 2.0,
+        "population": 334380
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 97.0,
+        "population": 16217430
+      }
+    ]
+  },
+  "CMR": {
+    "name": "Cameroon",
+    "iso3": "CMR",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 69.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 26546000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 69.0,
+        "population": 18316740
+      },
+      {
+        "religion": "Islam",
+        "pct": 21.0,
+        "population": 5574660
+      },
+      {
+        "religion": "Folk",
+        "pct": 8.0,
+        "population": 2123680
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.0,
+        "population": 530920
+      }
+    ]
+  },
+  "CAN": {
+    "name": "Canada",
+    "iso3": "CAN",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 63.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 37742000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 63.0,
+        "population": 23777460
+      },
+      {
+        "religion": "Islam",
+        "pct": 3.2,
+        "population": 1207744
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.5,
+        "population": 566130
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 1.1,
+        "population": 415162
+      },
+      {
+        "religion": "Judaism",
+        "pct": 1.0,
+        "population": 377420
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 28.7,
+        "population": 10831954
+      }
+    ]
+  },
+  "TCD": {
+    "name": "Chad",
+    "iso3": "TCD",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 58.4,
+    "contested": false,
+    "region": "Africa",
+    "population": 16426000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 35.0,
+        "population": 5749100
+      },
+      {
+        "religion": "Islam",
+        "pct": 58.4,
+        "population": 9592784
+      },
+      {
+        "religion": "Folk",
+        "pct": 4.5,
+        "population": 739170
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.1,
+        "population": 344946
+      }
+    ]
+  },
+  "CHL": {
+    "name": "Chile",
+    "iso3": "CHL",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 89.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 19116000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 89.0,
+        "population": 17013240
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 10.7,
+        "population": 2045412
+      }
+    ]
+  },
+  "CHN": {
+    "name": "China",
+    "iso3": "CHN",
+    "tier": "large",
+    "dominant": "Unaffiliated",
+    "dominantPct": 51.8,
+    "contested": true,
+    "region": "Asia-Pacific",
+    "population": 1439324000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 5.0,
+        "population": 71966200
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.8,
+        "population": 25907832
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 18.0,
+        "population": 259078320
+      },
+      {
+        "religion": "Folk",
+        "pct": 21.9,
+        "population": 315211955
+      },
+      {
+        "religion": "Other",
+        "pct": 2.0,
+        "population": 28786480
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 51.8,
+        "population": 745569832
+      }
+    ]
+  },
+  "COL": {
+    "name": "Colombia",
+    "iso3": "COL",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 95.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 50883000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 95.0,
+        "population": 48338850
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 4.8,
+        "population": 2442384
+      }
+    ]
+  },
+  "COD": {
+    "name": "Congo DR",
+    "iso3": "COD",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 96.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 89561000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 96.0,
+        "population": 85978560
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.5,
+        "population": 1343415
+      },
+      {
+        "religion": "Folk",
+        "pct": 1.0,
+        "population": 895610
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.5,
+        "population": 1343415
+      }
+    ]
+  },
+  "COG": {
+    "name": "Congo",
+    "iso3": "COG",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 86.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 5518000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 86.0,
+        "population": 4745480
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.6,
+        "population": 88288
+      },
+      {
+        "religion": "Folk",
+        "pct": 10.0,
+        "population": 551800
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.4,
+        "population": 132432
+      }
+    ]
+  },
+  "CIV": {
+    "name": "Cote d'Ivoire",
+    "iso3": "CIV",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 42.9,
+    "contested": true,
+    "region": "Africa",
+    "population": 26378000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 36.0,
+        "population": 9496080
+      },
+      {
+        "religion": "Islam",
+        "pct": 42.9,
+        "population": 11316162
+      },
+      {
+        "religion": "Folk",
+        "pct": 17.0,
+        "population": 4484260
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 4.1,
+        "population": 1081497
+      }
+    ]
+  },
+  "HRV": {
+    "name": "Croatia",
+    "iso3": "HRV",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 86.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 4105000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 86.0,
+        "population": 3530300
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.5,
+        "population": 61575
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 12.5,
+        "population": 513125
+      }
+    ]
+  },
+  "CUB": {
+    "name": "Cuba",
+    "iso3": "CUB",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 54.0,
+    "contested": true,
+    "region": "Americas",
+    "population": 11326000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 54.0,
+        "population": 6116040
+      },
+      {
+        "religion": "Folk",
+        "pct": 17.0,
+        "population": 1925420
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 23.0,
+        "population": 2604980
+      }
+    ]
+  },
+  "CZE": {
+    "name": "Czech Republic",
+    "iso3": "CZE",
+    "tier": "medium",
+    "dominant": "Unaffiliated",
+    "dominantPct": 77.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 10709000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 22.0,
+        "population": 2355980
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 77.0,
+        "population": 8245930
+      }
+    ]
+  },
+  "DNK": {
+    "name": "Denmark",
+    "iso3": "DNK",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 74.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 5792000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 74.0,
+        "population": 4286080
+      },
+      {
+        "religion": "Islam",
+        "pct": 5.0,
+        "population": 289600
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 18.0,
+        "population": 1042560
+      }
+    ]
+  },
+  "DOM": {
+    "name": "Dominican Republic",
+    "iso3": "DOM",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 91.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 10847000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 91.0,
+        "population": 9870770
+      },
+      {
+        "religion": "Folk",
+        "pct": 2.0,
+        "population": 216940
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 6.8,
+        "population": 737596
+      }
+    ]
+  },
+  "ECU": {
+    "name": "Ecuador",
+    "iso3": "ECU",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 94.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 17643000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 94.0,
+        "population": 16584420
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 5.9,
+        "population": 1040937
+      }
+    ]
+  },
+  "EGY": {
+    "name": "Egypt",
+    "iso3": "EGY",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 91.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 102334000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 9.0,
+        "population": 9210060
+      },
+      {
+        "religion": "Islam",
+        "pct": 91.0,
+        "population": 93123940
+      }
+    ]
+  },
+  "SLV": {
+    "name": "El Salvador",
+    "iso3": "SLV",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 91.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 6486000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 91.0,
+        "population": 5902260
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 8.8,
+        "population": 570768
+      }
+    ]
+  },
+  "ETH": {
+    "name": "Ethiopia",
+    "iso3": "ETH",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 63.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 114964000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 63.0,
+        "population": 72427320
+      },
+      {
+        "religion": "Islam",
+        "pct": 34.1,
+        "population": 39202724
+      },
+      {
+        "religion": "Folk",
+        "pct": 2.6,
+        "population": 2989064
+      }
+    ]
+  },
+  "FIN": {
+    "name": "Finland",
+    "iso3": "FIN",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 69.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 5541000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 69.0,
+        "population": 3823290
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.8,
+        "population": 99738
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 29.2,
+        "population": 1617972
+      }
+    ]
+  },
+  "FRA": {
+    "name": "France",
+    "iso3": "FRA",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 47.0,
+    "contested": true,
+    "region": "Europe",
+    "population": 65274000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 47.0,
+        "population": 30678780
+      },
+      {
+        "religion": "Islam",
+        "pct": 8.8,
+        "population": 5744112
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.0,
+        "population": 652740
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 39.0,
+        "population": 25456860
+      }
+    ]
+  },
+  "GEO": {
+    "name": "Georgia",
+    "iso3": "GEO",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 87.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 3989000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 87.0,
+        "population": 3470430
+      },
+      {
+        "religion": "Islam",
+        "pct": 10.7,
+        "population": 426823
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.3,
+        "population": 91747
+      }
+    ]
+  },
+  "DEU": {
+    "name": "Germany",
+    "iso3": "DEU",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 53.0,
+    "contested": true,
+    "region": "Europe",
+    "population": 83784000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 53.0,
+        "population": 44405520
+      },
+      {
+        "religion": "Islam",
+        "pct": 6.1,
+        "population": 5110824
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 36.2,
+        "population": 30329808
+      }
+    ]
+  },
+  "GHA": {
+    "name": "Ghana",
+    "iso3": "GHA",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 71.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 31073000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 71.0,
+        "population": 22061830
+      },
+      {
+        "religion": "Islam",
+        "pct": 17.6,
+        "population": 5468848
+      },
+      {
+        "religion": "Folk",
+        "pct": 10.0,
+        "population": 3107300
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.4,
+        "population": 435022
+      }
+    ]
+  },
+  "GRC": {
+    "name": "Greece",
+    "iso3": "GRC",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 90.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 10423000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 90.0,
+        "population": 9380700
+      },
+      {
+        "religion": "Islam",
+        "pct": 4.3,
+        "population": 448189
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 5.7,
+        "population": 594111
+      }
+    ]
+  },
+  "GTM": {
+    "name": "Guatemala",
+    "iso3": "GTM",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 96.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 17916000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 96.0,
+        "population": 17199360
+      },
+      {
+        "religion": "Folk",
+        "pct": 1.0,
+        "population": 179160
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.9,
+        "population": 519564
+      }
+    ]
+  },
+  "GIN": {
+    "name": "Guinea",
+    "iso3": "GIN",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 84.4,
+    "contested": false,
+    "region": "Africa",
+    "population": 13133000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 5.0,
+        "population": 656650
+      },
+      {
+        "religion": "Islam",
+        "pct": 84.4,
+        "population": 11084252
+      },
+      {
+        "religion": "Folk",
+        "pct": 10.0,
+        "population": 1313300
+      }
+    ]
+  },
+  "HTI": {
+    "name": "Haiti",
+    "iso3": "HTI",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 87.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 11403000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 87.0,
+        "population": 9920610
+      },
+      {
+        "religion": "Folk",
+        "pct": 11.0,
+        "population": 1254330
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.9,
+        "population": 216657
+      }
+    ]
+  },
+  "HND": {
+    "name": "Honduras",
+    "iso3": "HND",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 97.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 9905000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 97.0,
+        "population": 9607850
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.8,
+        "population": 277340
+      }
+    ]
+  },
+  "HUN": {
+    "name": "Hungary",
+    "iso3": "HUN",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 70.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 9660000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 70.0,
+        "population": 6762000
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 27.7,
+        "population": 2675820
+      }
+    ]
+  },
+  "IND": {
+    "name": "India",
+    "iso3": "IND",
+    "tier": "large",
+    "dominant": "Hinduism",
+    "dominantPct": 79.8,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 1380004000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 2.3,
+        "population": 31740091
+      },
+      {
+        "religion": "Islam",
+        "pct": 14.2,
+        "population": 195960568
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 79.8,
+        "population": 1101243192
+      },
+      {
+        "religion": "Sikhism",
+        "pct": 1.7,
+        "population": 23460068
+      }
+    ]
+  },
+  "IDN": {
+    "name": "Indonesia",
+    "iso3": "IDN",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 87.2,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 273524000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 10.0,
+        "population": 27352400
+      },
+      {
+        "religion": "Islam",
+        "pct": 87.2,
+        "population": 238512928
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.7,
+        "population": 4649908
+      },
+      {
+        "religion": "Folk",
+        "pct": 1.8,
+        "population": 4923432
+      }
+    ]
+  },
+  "IRN": {
+    "name": "Iran",
+    "iso3": "IRN",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 99.4,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 83993000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 839930
+      },
+      {
+        "religion": "Islam",
+        "pct": 99.4,
+        "population": 83489042
+      }
+    ]
+  },
+  "IRQ": {
+    "name": "Iraq",
+    "iso3": "IRQ",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 98.9,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 40223000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 402230
+      },
+      {
+        "religion": "Islam",
+        "pct": 98.9,
+        "population": 39780547
+      }
+    ]
+  },
+  "IRL": {
+    "name": "Ireland",
+    "iso3": "IRL",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 86.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 4938000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 86.0,
+        "population": 4246680
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.3,
+        "population": 64194
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.0,
+        "population": 49380
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 11.1,
+        "population": 548118
+      }
+    ]
+  },
+  "ISR": {
+    "name": "Israel",
+    "iso3": "ISR",
+    "tier": "medium",
+    "dominant": "Judaism",
+    "dominantPct": 74.7,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 8656000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.9,
+        "population": 164464
+      },
+      {
+        "religion": "Islam",
+        "pct": 17.7,
+        "population": 1532112
+      },
+      {
+        "religion": "Judaism",
+        "pct": 74.7,
+        "population": 6466032
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 5.7,
+        "population": 493392
+      }
+    ]
+  },
+  "ITA": {
+    "name": "Italy",
+    "iso3": "ITA",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 73.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 60462000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 73.0,
+        "population": 44137260
+      },
+      {
+        "religion": "Islam",
+        "pct": 4.8,
+        "population": 2902176
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 21.6,
+        "population": 13059792
+      }
+    ]
+  },
+  "JPN": {
+    "name": "Japan",
+    "iso3": "JPN",
+    "tier": "medium",
+    "dominant": "Folk",
+    "dominantPct": 51.8,
+    "contested": true,
+    "region": "Asia-Pacific",
+    "population": 126476000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 1264760
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 36.2,
+        "population": 45784312
+      },
+      {
+        "religion": "Folk",
+        "pct": 51.8,
+        "population": 65514568
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 7.0,
+        "population": 8853320
+      }
+    ]
+  },
+  "JOR": {
+    "name": "Jordan",
+    "iso3": "JOR",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 97.2,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 10203000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 2.0,
+        "population": 204060
+      },
+      {
+        "religion": "Islam",
+        "pct": 97.2,
+        "population": 9917316
+      }
+    ]
+  },
+  "KAZ": {
+    "name": "Kazakhstan",
+    "iso3": "KAZ",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 70.2,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 18777000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 5.0,
+        "population": 938850
+      },
+      {
+        "religion": "Islam",
+        "pct": 70.2,
+        "population": 13181454
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 24.7,
+        "population": 4637919
+      }
+    ]
+  },
+  "KEN": {
+    "name": "Kenya",
+    "iso3": "KEN",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 85.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 53771000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 85.0,
+        "population": 45705350
+      },
+      {
+        "religion": "Islam",
+        "pct": 11.0,
+        "population": 5914810
+      },
+      {
+        "religion": "Folk",
+        "pct": 2.0,
+        "population": 1075420
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.6,
+        "population": 860336
+      }
+    ]
+  },
+  "KWT": {
+    "name": "Kuwait",
+    "iso3": "KWT",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 74.1,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 4271000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 4.0,
+        "population": 170840
+      },
+      {
+        "religion": "Islam",
+        "pct": 74.1,
+        "population": 3164811
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 18.0,
+        "population": 768780
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 3.9,
+        "population": 166569
+      }
+    ]
+  },
+  "KGZ": {
+    "name": "Kyrgyzstan",
+    "iso3": "KGZ",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 88.0,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 6524000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 7.0,
+        "population": 456680
+      },
+      {
+        "religion": "Islam",
+        "pct": 88.0,
+        "population": 5741120
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 4.8,
+        "population": 313152
+      }
+    ]
+  },
+  "LAO": {
+    "name": "Laos",
+    "iso3": "LAO",
+    "tier": "medium",
+    "dominant": "Buddhism",
+    "dominantPct": 64.7,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 7276000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 2.0,
+        "population": 145520
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 64.7,
+        "population": 4707572
+      },
+      {
+        "religion": "Folk",
+        "pct": 33.0,
+        "population": 2401080
+      }
+    ]
+  },
+  "LBN": {
+    "name": "Lebanon",
+    "iso3": "LBN",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 61.3,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 6825000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 36.0,
+        "population": 2457000
+      },
+      {
+        "religion": "Islam",
+        "pct": 61.3,
+        "population": 4183725
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.7,
+        "population": 184275
+      }
+    ]
+  },
+  "LBR": {
+    "name": "Liberia",
+    "iso3": "LBR",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 86.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 5058000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 86.0,
+        "population": 4349880
+      },
+      {
+        "religion": "Islam",
+        "pct": 12.2,
+        "population": 617076
+      },
+      {
+        "religion": "Folk",
+        "pct": 1.5,
+        "population": 75870
+      }
+    ]
+  },
+  "LBY": {
+    "name": "Libya",
+    "iso3": "LBY",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 96.6,
+    "contested": false,
+    "region": "Africa",
+    "population": 6871000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 68710
+      },
+      {
+        "religion": "Islam",
+        "pct": 96.6,
+        "population": 6637386
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 3.4,
+        "population": 233614
+      }
+    ]
+  },
+  "MDG": {
+    "name": "Madagascar",
+    "iso3": "MDG",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 85.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 27692000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 85.0,
+        "population": 23538200
+      },
+      {
+        "religion": "Islam",
+        "pct": 7.0,
+        "population": 1938440
+      },
+      {
+        "religion": "Folk",
+        "pct": 6.0,
+        "population": 1661520
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.0,
+        "population": 553840
+      }
+    ]
+  },
+  "MWI": {
+    "name": "Malawi",
+    "iso3": "MWI",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 83.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 19130000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 83.0,
+        "population": 15877900
+      },
+      {
+        "religion": "Islam",
+        "pct": 13.8,
+        "population": 2639940
+      },
+      {
+        "religion": "Folk",
+        "pct": 1.5,
+        "population": 286950
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.7,
+        "population": 325210
+      }
+    ]
+  },
+  "MYS": {
+    "name": "Malaysia",
+    "iso3": "MYS",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 61.3,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 32366000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 9.0,
+        "population": 2912940
+      },
+      {
+        "religion": "Islam",
+        "pct": 61.3,
+        "population": 19840358
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 6.3,
+        "population": 2039058
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 19.8,
+        "population": 6408468
+      },
+      {
+        "religion": "Folk",
+        "pct": 1.3,
+        "population": 420758
+      }
+    ]
+  },
+  "MLI": {
+    "name": "Mali",
+    "iso3": "MLI",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 94.8,
+    "contested": false,
+    "region": "Africa",
+    "population": 20251000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 2.0,
+        "population": 405020
+      },
+      {
+        "religion": "Islam",
+        "pct": 94.8,
+        "population": 19197948
+      },
+      {
+        "religion": "Folk",
+        "pct": 2.4,
+        "population": 486024
+      }
+    ]
+  },
+  "MRT": {
+    "name": "Mauritania",
+    "iso3": "MRT",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 99.9,
+    "contested": false,
+    "region": "Africa",
+    "population": 4650000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 46500
+      },
+      {
+        "religion": "Islam",
+        "pct": 99.9,
+        "population": 4645350
+      }
+    ]
+  },
+  "MEX": {
+    "name": "Mexico",
+    "iso3": "MEX",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 90.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 128933000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 90.0,
+        "population": 116039700
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 9.4,
+        "population": 12119702
+      }
+    ]
+  },
+  "MNG": {
+    "name": "Mongolia",
+    "iso3": "MNG",
+    "tier": "large",
+    "dominant": "Buddhism",
+    "dominantPct": 53.0,
+    "contested": true,
+    "region": "Asia-Pacific",
+    "population": 3278000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 2.0,
+        "population": 65560
+      },
+      {
+        "religion": "Islam",
+        "pct": 3.0,
+        "population": 98340
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 53.0,
+        "population": 1737340
+      },
+      {
+        "religion": "Folk",
+        "pct": 38.6,
+        "population": 1265308
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.0,
+        "population": 65560
+      }
+    ]
+  },
+  "MAR": {
+    "name": "Morocco",
+    "iso3": "MAR",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 99.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 36911000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 369110
+      },
+      {
+        "religion": "Islam",
+        "pct": 99.0,
+        "population": 36541890
+      }
+    ]
+  },
+  "MOZ": {
+    "name": "Mozambique",
+    "iso3": "MOZ",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 57.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 31255000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 57.0,
+        "population": 17815350
+      },
+      {
+        "religion": "Islam",
+        "pct": 18.9,
+        "population": 5907195
+      },
+      {
+        "religion": "Folk",
+        "pct": 19.0,
+        "population": 5938450
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 5.1,
+        "population": 1594005
+      }
+    ]
+  },
+  "MMR": {
+    "name": "Myanmar",
+    "iso3": "MMR",
+    "tier": "large",
+    "dominant": "Buddhism",
+    "dominantPct": 87.9,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 54410000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 4.0,
+        "population": 2176400
+      },
+      {
+        "religion": "Islam",
+        "pct": 4.3,
+        "population": 2339630
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.0,
+        "population": 544100
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 87.9,
+        "population": 47826390
+      },
+      {
+        "religion": "Folk",
+        "pct": 2.5,
+        "population": 1360250
+      }
+    ]
+  },
+  "NAM": {
+    "name": "Namibia",
+    "iso3": "NAM",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 96.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 2541000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 96.0,
+        "population": 2439360
+      },
+      {
+        "religion": "Folk",
+        "pct": 2.0,
+        "population": 50820
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.9,
+        "population": 48279
+      }
+    ]
+  },
+  "NPL": {
+    "name": "Nepal",
+    "iso3": "NPL",
+    "tier": "medium",
+    "dominant": "Hinduism",
+    "dominantPct": 81.3,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 29137000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.4,
+        "population": 407918
+      },
+      {
+        "religion": "Islam",
+        "pct": 4.4,
+        "population": 1282028
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 81.3,
+        "population": 23688381
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 9.0,
+        "population": 2622330
+      },
+      {
+        "religion": "Folk",
+        "pct": 3.0,
+        "population": 874110
+      }
+    ]
+  },
+  "NLD": {
+    "name": "Netherlands",
+    "iso3": "NLD",
+    "tier": "medium",
+    "dominant": "Unaffiliated",
+    "dominantPct": 50.1,
+    "contested": true,
+    "region": "Europe",
+    "population": 17134000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 43.0,
+        "population": 7367620
+      },
+      {
+        "religion": "Islam",
+        "pct": 5.0,
+        "population": 856700
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.1,
+        "population": 188474
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 50.1,
+        "population": 8584134
+      }
+    ]
+  },
+  "NZL": {
+    "name": "New Zealand",
+    "iso3": "NZL",
+    "tier": "medium",
+    "dominant": "Unaffiliated",
+    "dominantPct": 48.9,
+    "contested": true,
+    "region": "Asia-Pacific",
+    "population": 4822000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 48.0,
+        "population": 2314560
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.3,
+        "population": 62686
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 2.1,
+        "population": 101262
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 1.5,
+        "population": 72330
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 48.9,
+        "population": 2357958
+      }
+    ]
+  },
+  "NIC": {
+    "name": "Nicaragua",
+    "iso3": "NIC",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 87.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 6625000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 87.0,
+        "population": 5763750
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 12.8,
+        "population": 848000
+      }
+    ]
+  },
+  "NER": {
+    "name": "Niger",
+    "iso3": "NER",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 98.3,
+    "contested": false,
+    "region": "Africa",
+    "population": 24207000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 242070
+      },
+      {
+        "religion": "Islam",
+        "pct": 98.3,
+        "population": 23795481
+      }
+    ]
+  },
+  "NGA": {
+    "name": "Nigeria",
+    "iso3": "NGA",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 49.0,
+    "contested": true,
+    "region": "Africa",
+    "population": 206140000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 49.0,
+        "population": 101008600
+      },
+      {
+        "religion": "Islam",
+        "pct": 48.8,
+        "population": 100596320
+      },
+      {
+        "religion": "Folk",
+        "pct": 1.0,
+        "population": 2061400
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.2,
+        "population": 2473680
+      }
+    ]
+  },
+  "PRK": {
+    "name": "North Korea",
+    "iso3": "PRK",
+    "tier": "medium",
+    "dominant": "Folk",
+    "dominantPct": 72.0,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 25779000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 2.0,
+        "population": 515580
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 22.9,
+        "population": 5903391
+      },
+      {
+        "religion": "Folk",
+        "pct": 72.0,
+        "population": 18560880
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 3.0,
+        "population": 773370
+      }
+    ]
+  },
+  "NOR": {
+    "name": "Norway",
+    "iso3": "NOR",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 72.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 5421000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 72.0,
+        "population": 3903120
+      },
+      {
+        "religion": "Islam",
+        "pct": 3.4,
+        "population": 184314
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 23.5,
+        "population": 1273935
+      }
+    ]
+  },
+  "OMN": {
+    "name": "Oman",
+    "iso3": "OMN",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 85.9,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 4975000,
+    "breakdown": [
+      {
+        "religion": "Islam",
+        "pct": 85.9,
+        "population": 4273525
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 5.5,
+        "population": 273625
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 8.2,
+        "population": 407950
+      }
+    ]
+  },
+  "PAK": {
+    "name": "Pakistan",
+    "iso3": "PAK",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 96.5,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 220892000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 2208920
+      },
+      {
+        "religion": "Islam",
+        "pct": 96.5,
+        "population": 213160780
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.6,
+        "population": 3534272
+      }
+    ]
+  },
+  "PAN": {
+    "name": "Panama",
+    "iso3": "PAN",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 90.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 4315000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 90.0,
+        "population": 3883500
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.8,
+        "population": 77670
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 7.6,
+        "population": 327940
+      }
+    ]
+  },
+  "PNG": {
+    "name": "Papua New Guinea",
+    "iso3": "PNG",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 98.0,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 8947000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 98.0,
+        "population": 8768060
+      },
+      {
+        "religion": "Folk",
+        "pct": 1.0,
+        "population": 89470
+      }
+    ]
+  },
+  "PRY": {
+    "name": "Paraguay",
+    "iso3": "PRY",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 96.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 7133000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 96.0,
+        "population": 6847680
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 3.5,
+        "population": 249655
+      }
+    ]
+  },
+  "PER": {
+    "name": "Peru",
+    "iso3": "PER",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 95.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 32972000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 95.0,
+        "population": 31323400
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 4.4,
+        "population": 1450768
+      }
+    ]
+  },
+  "PHL": {
+    "name": "Philippines",
+    "iso3": "PHL",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 91.0,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 109581000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 91.0,
+        "population": 99718710
+      },
+      {
+        "religion": "Islam",
+        "pct": 6.0,
+        "population": 6574860
+      }
+    ]
+  },
+  "POL": {
+    "name": "Poland",
+    "iso3": "POL",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 91.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 37847000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 91.0,
+        "population": 34440770
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 8.9,
+        "population": 3368383
+      }
+    ]
+  },
+  "PRT": {
+    "name": "Portugal",
+    "iso3": "PRT",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 86.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 10196000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 86.0,
+        "population": 8768560
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 13.6,
+        "population": 1386656
+      }
+    ]
+  },
+  "QAT": {
+    "name": "Qatar",
+    "iso3": "QAT",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 65.5,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 2881000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 9.0,
+        "population": 259290
+      },
+      {
+        "religion": "Islam",
+        "pct": 65.5,
+        "population": 1887055
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 15.9,
+        "population": 458079
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 8.9,
+        "population": 256409
+      }
+    ]
+  },
+  "ROU": {
+    "name": "Romania",
+    "iso3": "ROU",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 92.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 19238000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 92.0,
+        "population": 17698960
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 7.7,
+        "population": 1481326
+      }
+    ]
+  },
+  "RUS": {
+    "name": "Russia",
+    "iso3": "RUS",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 71.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 145934000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 71.0,
+        "population": 103613140
+      },
+      {
+        "religion": "Islam",
+        "pct": 6.5,
+        "population": 9485710
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 22.5,
+        "population": 32835150
+      }
+    ]
+  },
+  "RWA": {
+    "name": "Rwanda",
+    "iso3": "RWA",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 93.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 12952000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 93.0,
+        "population": 12045360
+      },
+      {
+        "religion": "Islam",
+        "pct": 2.0,
+        "population": 259040
+      },
+      {
+        "religion": "Folk",
+        "pct": 3.0,
+        "population": 388560
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.0,
+        "population": 259040
+      }
+    ]
+  },
+  "SAU": {
+    "name": "Saudi Arabia",
+    "iso3": "SAU",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 97.1,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 34814000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 3.0,
+        "population": 1044420
+      },
+      {
+        "religion": "Islam",
+        "pct": 97.1,
+        "population": 33804394
+      }
+    ]
+  },
+  "SEN": {
+    "name": "Senegal",
+    "iso3": "SEN",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 95.9,
+    "contested": false,
+    "region": "Africa",
+    "population": 16744000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 4.0,
+        "population": 669760
+      },
+      {
+        "religion": "Islam",
+        "pct": 95.9,
+        "population": 16057496
+      }
+    ]
+  },
+  "SRB": {
+    "name": "Serbia",
+    "iso3": "SRB",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 91.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 8737000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 91.0,
+        "population": 7950670
+      },
+      {
+        "religion": "Islam",
+        "pct": 3.1,
+        "population": 270847
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 5.9,
+        "population": 515483
+      }
+    ]
+  },
+  "SLE": {
+    "name": "Sierra Leone",
+    "iso3": "SLE",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 70.9,
+    "contested": false,
+    "region": "Africa",
+    "population": 7977000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 21.8,
+        "population": 1740436
+      },
+      {
+        "religion": "Islam",
+        "pct": 70.9,
+        "population": 5656418
+      },
+      {
+        "religion": "Folk",
+        "pct": 5.5,
+        "population": 435109
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.8,
+        "population": 145036
+      }
+    ]
+  },
+  "SGP": {
+    "name": "Singapore",
+    "iso3": "SGP",
+    "tier": "small",
+    "dominant": "Buddhism",
+    "dominantPct": 33.9,
+    "contested": true,
+    "region": "Asia-Pacific",
+    "population": 5850000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 19.0,
+        "population": 1111500
+      },
+      {
+        "religion": "Islam",
+        "pct": 15.6,
+        "population": 912600
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 5.0,
+        "population": 292500
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 33.9,
+        "population": 1983150
+      },
+      {
+        "religion": "Folk",
+        "pct": 1.0,
+        "population": 58500
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 18.5,
+        "population": 1082250
+      }
+    ]
+  },
+  "SVK": {
+    "name": "Slovakia",
+    "iso3": "SVK",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 74.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 5460000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 74.0,
+        "population": 4040400
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 25.8,
+        "population": 1408680
+      }
+    ]
+  },
+  "SOM": {
+    "name": "Somalia",
+    "iso3": "SOM",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 99.8,
+    "contested": false,
+    "region": "Africa",
+    "population": 15893000,
+    "breakdown": [
+      {
+        "religion": "Islam",
+        "pct": 99.8,
+        "population": 15861214
+      }
+    ]
+  },
+  "ZAF": {
+    "name": "South Africa",
+    "iso3": "ZAF",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 86.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 59309000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 86.0,
+        "population": 51005740
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.9,
+        "population": 1126871
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.3,
+        "population": 771017
+      },
+      {
+        "religion": "Folk",
+        "pct": 3.0,
+        "population": 1779270
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 7.4,
+        "population": 4388866
+      }
+    ]
+  },
+  "KOR": {
+    "name": "South Korea",
+    "iso3": "KOR",
+    "tier": "medium",
+    "dominant": "Unaffiliated",
+    "dominantPct": 46.6,
+    "contested": true,
+    "region": "Asia-Pacific",
+    "population": 51269000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 29.0,
+        "population": 14868010
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 23.0,
+        "population": 11791870
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 46.6,
+        "population": 23891354
+      }
+    ]
+  },
+  "SSD": {
+    "name": "South Sudan",
+    "iso3": "SSD",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 61.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 11194000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 61.0,
+        "population": 6828340
+      },
+      {
+        "religion": "Islam",
+        "pct": 35.6,
+        "population": 3985064
+      },
+      {
+        "religion": "Folk",
+        "pct": 2.0,
+        "population": 223880
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.4,
+        "population": 156715
+      }
+    ]
+  },
+  "ESP": {
+    "name": "Spain",
+    "iso3": "ESP",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 67.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 46755000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 67.0,
+        "population": 31325850
+      },
+      {
+        "religion": "Islam",
+        "pct": 2.6,
+        "population": 1215630
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 29.7,
+        "population": 13886235
+      }
+    ]
+  },
+  "LKA": {
+    "name": "Sri Lanka",
+    "iso3": "LKA",
+    "tier": "medium",
+    "dominant": "Buddhism",
+    "dominantPct": 70.2,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 21413000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 7.0,
+        "population": 1498910
+      },
+      {
+        "religion": "Islam",
+        "pct": 9.7,
+        "population": 2077060
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 12.6,
+        "population": 2698038
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 70.2,
+        "population": 15031926
+      }
+    ]
+  },
+  "SDN": {
+    "name": "Sudan",
+    "iso3": "SDN",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 97.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 43849000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 3.0,
+        "population": 1315470
+      },
+      {
+        "religion": "Islam",
+        "pct": 97.0,
+        "population": 42533530
+      }
+    ]
+  },
+  "SWE": {
+    "name": "Sweden",
+    "iso3": "SWE",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 64.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 10099000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 64.0,
+        "population": 6463360
+      },
+      {
+        "religion": "Islam",
+        "pct": 8.1,
+        "population": 818019
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 27.2,
+        "population": 2746928
+      }
+    ]
+  },
+  "CHE": {
+    "name": "Switzerland",
+    "iso3": "CHE",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 62.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 8655000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 62.0,
+        "population": 5366100
+      },
+      {
+        "religion": "Islam",
+        "pct": 5.4,
+        "population": 467370
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 31.4,
+        "population": 2717670
+      }
+    ]
+  },
+  "SYR": {
+    "name": "Syria",
+    "iso3": "SYR",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 92.8,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 17500000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 5.0,
+        "population": 875000
+      },
+      {
+        "religion": "Islam",
+        "pct": 92.8,
+        "population": 16240000
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.2,
+        "population": 385000
+      }
+    ]
+  },
+  "TWN": {
+    "name": "Taiwan",
+    "iso3": "TWN",
+    "tier": "medium",
+    "dominant": "Folk",
+    "dominantPct": 44.0,
+    "contested": true,
+    "region": "Asia-Pacific",
+    "population": 23816000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 4.0,
+        "population": 952640
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 35.1,
+        "population": 8359416
+      },
+      {
+        "religion": "Folk",
+        "pct": 44.0,
+        "population": 10479040
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 14.7,
+        "population": 3500952
+      }
+    ]
+  },
+  "TJK": {
+    "name": "Tajikistan",
+    "iso3": "TJK",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 98.0,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 9538000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 95380
+      },
+      {
+        "religion": "Islam",
+        "pct": 98.0,
+        "population": 9347240
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.0,
+        "population": 95380
+      }
+    ]
+  },
+  "TZA": {
+    "name": "Tanzania",
+    "iso3": "TZA",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 61.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 59734000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 61.0,
+        "population": 36437740
+      },
+      {
+        "religion": "Islam",
+        "pct": 35.2,
+        "population": 21026368
+      },
+      {
+        "religion": "Folk",
+        "pct": 2.0,
+        "population": 1194680
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.8,
+        "population": 1075212
+      }
+    ]
+  },
+  "THA": {
+    "name": "Thailand",
+    "iso3": "THA",
+    "tier": "medium",
+    "dominant": "Buddhism",
+    "dominantPct": 93.2,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 69800000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 698000
+      },
+      {
+        "religion": "Islam",
+        "pct": 4.9,
+        "population": 3420200
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 93.2,
+        "population": 65053600
+      }
+    ]
+  },
+  "TGO": {
+    "name": "Togo",
+    "iso3": "TGO",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 43.0,
+    "contested": true,
+    "region": "Africa",
+    "population": 8279000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 43.0,
+        "population": 3559970
+      },
+      {
+        "religion": "Islam",
+        "pct": 14.0,
+        "population": 1159060
+      },
+      {
+        "religion": "Folk",
+        "pct": 41.0,
+        "population": 3394390
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.0,
+        "population": 165580
+      }
+    ]
+  },
+  "TTO": {
+    "name": "Trinidad and Tobago",
+    "iso3": "TTO",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 65.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 1399000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 65.0,
+        "population": 909350
+      },
+      {
+        "religion": "Islam",
+        "pct": 5.9,
+        "population": 82541
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 18.2,
+        "population": 254618
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 9.8,
+        "population": 137102
+      }
+    ]
+  },
+  "TUN": {
+    "name": "Tunisia",
+    "iso3": "TUN",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 99.8,
+    "contested": false,
+    "region": "Africa",
+    "population": 11819000,
+    "breakdown": [
+      {
+        "religion": "Islam",
+        "pct": 99.8,
+        "population": 11795362
+      }
+    ]
+  },
+  "TUR": {
+    "name": "Turkey",
+    "iso3": "TUR",
+    "tier": "large",
+    "dominant": "Islam",
+    "dominantPct": 98.0,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 84339000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 2.0,
+        "population": 1686780
+      },
+      {
+        "religion": "Islam",
+        "pct": 98.0,
+        "population": 82652220
+      }
+    ]
+  },
+  "TKM": {
+    "name": "Turkmenistan",
+    "iso3": "TKM",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 93.0,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 6031000,
+    "breakdown": [
+      {
+        "religion": "Islam",
+        "pct": 93.0,
+        "population": 5608830
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 7.0,
+        "population": 422170
+      }
+    ]
+  },
+  "UGA": {
+    "name": "Uganda",
+    "iso3": "UGA",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 86.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 45741000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 86.0,
+        "population": 39337260
+      },
+      {
+        "religion": "Islam",
+        "pct": 13.7,
+        "population": 6266517
+      }
+    ]
+  },
+  "UKR": {
+    "name": "Ukraine",
+    "iso3": "UKR",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 87.0,
+    "contested": false,
+    "region": "Europe",
+    "population": 43734000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 87.0,
+        "population": 38048580
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.1,
+        "population": 481074
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 11.9,
+        "population": 5204346
+      }
+    ]
+  },
+  "ARE": {
+    "name": "United Arab Emirates",
+    "iso3": "ARE",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 76.9,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 9890000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 12.0,
+        "population": 1186800
+      },
+      {
+        "religion": "Islam",
+        "pct": 76.9,
+        "population": 7605410
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 6.6,
+        "population": 652740
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 3.8,
+        "population": 375820
+      }
+    ]
+  },
+  "GBR": {
+    "name": "United Kingdom",
+    "iso3": "GBR",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 53.0,
+    "contested": true,
+    "region": "Europe",
+    "population": 67886000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 53.0,
+        "population": 35979580
+      },
+      {
+        "religion": "Islam",
+        "pct": 5.0,
+        "population": 3394300
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.3,
+        "population": 882518
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 37.6,
+        "population": 25525136
+      }
+    ]
+  },
+  "USA": {
+    "name": "United States",
+    "iso3": "USA",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 65.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 331003000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 65.0,
+        "population": 215151950
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.1,
+        "population": 3641033
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 1.0,
+        "population": 3310030
+      },
+      {
+        "religion": "Judaism",
+        "pct": 1.9,
+        "population": 6289057
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 26.0,
+        "population": 86060780
+      }
+    ]
+  },
+  "URY": {
+    "name": "Uruguay",
+    "iso3": "URY",
+    "tier": "medium",
+    "dominant": "Unaffiliated",
+    "dominantPct": 57.5,
+    "contested": false,
+    "region": "Americas",
+    "population": 3474000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 42.0,
+        "population": 1459080
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 57.5,
+        "population": 1997550
+      }
+    ]
+  },
+  "UZB": {
+    "name": "Uzbekistan",
+    "iso3": "UZB",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 88.0,
+    "contested": false,
+    "region": "Asia-Pacific",
+    "population": 33469000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 334690
+      },
+      {
+        "religion": "Islam",
+        "pct": 88.0,
+        "population": 29452720
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 11.0,
+        "population": 3681590
+      }
+    ]
+  },
+  "VEN": {
+    "name": "Venezuela",
+    "iso3": "VEN",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 95.0,
+    "contested": false,
+    "region": "Americas",
+    "population": 28436000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 95.0,
+        "population": 27014200
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 4.2,
+        "population": 1194312
+      }
+    ]
+  },
+  "VNM": {
+    "name": "Vietnam",
+    "iso3": "VNM",
+    "tier": "medium",
+    "dominant": "Folk",
+    "dominantPct": 45.3,
+    "contested": true,
+    "region": "Asia-Pacific",
+    "population": 97339000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 7.0,
+        "population": 6813730
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 14.9,
+        "population": 14503511
+      },
+      {
+        "religion": "Folk",
+        "pct": 45.3,
+        "population": 44094567
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 29.6,
+        "population": 28812344
+      }
+    ]
+  },
+  "YEM": {
+    "name": "Yemen",
+    "iso3": "YEM",
+    "tier": "medium",
+    "dominant": "Islam",
+    "dominantPct": 99.2,
+    "contested": false,
+    "region": "Middle East-North Africa",
+    "population": 29826000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 1.0,
+        "population": 298260
+      },
+      {
+        "religion": "Islam",
+        "pct": 99.2,
+        "population": 29587392
+      }
+    ]
+  },
+  "ZMB": {
+    "name": "Zambia",
+    "iso3": "ZMB",
+    "tier": "large",
+    "dominant": "Christianity",
+    "dominantPct": 95.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 18384000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 95.0,
+        "population": 17464800
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.0,
+        "population": 183840
+      },
+      {
+        "religion": "Folk",
+        "pct": 2.0,
+        "population": 367680
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 2.0,
+        "population": 367680
+      }
+    ]
+  },
+  "ZWE": {
+    "name": "Zimbabwe",
+    "iso3": "ZWE",
+    "tier": "medium",
+    "dominant": "Christianity",
+    "dominantPct": 87.0,
+    "contested": false,
+    "region": "Africa",
+    "population": 14863000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 87.0,
+        "population": 12930810
+      },
+      {
+        "religion": "Islam",
+        "pct": 1.0,
+        "population": 148630
+      },
+      {
+        "religion": "Folk",
+        "pct": 9.0,
+        "population": 1337670
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 3.0,
+        "population": 445890
+      }
+    ]
+  }
+}

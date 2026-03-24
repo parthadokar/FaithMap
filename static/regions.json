@@ -1,0 +1,182 @@
+[
+  {
+    "region": "Asia-Pacific",
+    "countries": 29,
+    "population": 4305477000,
+    "breakdown": [
+      {
+        "religion": "Hinduism",
+        "pct": 26.5,
+        "population": 1140769088
+      },
+      {
+        "religion": "Islam",
+        "pct": 22.3,
+        "population": 962168660
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 19.4,
+        "population": 833823267
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 11.8,
+        "population": 507693332
+      },
+      {
+        "religion": "Folk",
+        "pct": 10.8,
+        "population": 465253918
+      },
+      {
+        "religion": "Christianity",
+        "pct": 7.1,
+        "population": 306094989
+      },
+      {
+        "religion": "Other",
+        "pct": 0.7,
+        "population": 28786480
+      },
+      {
+        "religion": "Sikhism",
+        "pct": 0.5,
+        "population": 23460068
+      }
+    ]
+  },
+  {
+    "region": "Africa",
+    "countries": 36,
+    "population": 1246890000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 51.0,
+        "population": 635340696
+      },
+      {
+        "religion": "Islam",
+        "pct": 44.5,
+        "population": 555293359
+      },
+      {
+        "religion": "Folk",
+        "pct": 3.0,
+        "population": 37080787
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 1.4,
+        "population": 17080125
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 0.1,
+        "population": 771017
+      }
+    ]
+  },
+  {
+    "region": "Americas",
+    "countries": 22,
+    "population": 1006985000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 80.7,
+        "population": 812445060
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 14.4,
+        "population": 145476080
+      },
+      {
+        "religion": "Folk",
+        "pct": 0.8,
+        "population": 8177220
+      },
+      {
+        "religion": "Judaism",
+        "pct": 0.7,
+        "population": 6666477
+      },
+      {
+        "religion": "Islam",
+        "pct": 0.6,
+        "population": 5912908
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 0.4,
+        "population": 4130778
+      },
+      {
+        "religion": "Buddhism",
+        "pct": 0.0,
+        "population": 415162
+      }
+    ]
+  },
+  {
+    "region": "Europe",
+    "countries": 32,
+    "population": 747987000,
+    "breakdown": [
+      {
+        "religion": "Christianity",
+        "pct": 65.6,
+        "population": 490913870
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 26.4,
+        "population": 197299014
+      },
+      {
+        "religion": "Islam",
+        "pct": 6.3,
+        "population": 47426361
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 0.2,
+        "population": 1773112
+      }
+    ]
+  },
+  {
+    "region": "Middle East-North Africa",
+    "countries": 14,
+    "population": 340098000,
+    "breakdown": [
+      {
+        "religion": "Islam",
+        "pct": 93.9,
+        "population": 319371923
+      },
+      {
+        "religion": "Christianity",
+        "pct": 2.9,
+        "population": 9742254
+      },
+      {
+        "religion": "Judaism",
+        "pct": 1.9,
+        "population": 6466032
+      },
+      {
+        "religion": "Unaffiliated",
+        "pct": 0.7,
+        "population": 2393661
+      },
+      {
+        "religion": "Hinduism",
+        "pct": 0.7,
+        "population": 2323424
+      }
+    ]
+  }
+]

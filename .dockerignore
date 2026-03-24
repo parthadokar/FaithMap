@@ -1,0 +1,10 @@
+node_modules/
+build/
+.svelte-kit/
+.git/
+*.md
+data/raw/
+pipeline/__pycache__/
+*.pyc
+.env
+.env.*
