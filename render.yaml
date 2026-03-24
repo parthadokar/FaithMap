@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: faithmap
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
