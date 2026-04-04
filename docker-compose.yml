@@ -1,6 +1,9 @@
 services:
   faithmap:
     build: .
+    env_file:
+      - path: .env
+        required: false
     ports:
-      - "3000:80"
+      - "${HOST_PORT:-3000}:80"
     restart: unless-stopped

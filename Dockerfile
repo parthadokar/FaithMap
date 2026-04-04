@@ -1,4 +1,4 @@
-# Stage 1: Build the SvelteKit static site
+# Stage 1: Build the React static site
 FROM node:20-alpine AS builder
 
 WORKDIR /app
@@ -14,8 +14,8 @@ RUN npm run build
 # Stage 2: Serve with Nginx
 FROM nginx:alpine
 
-# Copy built static files
-COPY --from=builder /app/build /usr/share/nginx/html
+# Copy built static files (Vite outputs to dist/)
+COPY --from=builder /app/dist /usr/share/nginx/html
 
 # Copy nginx config as a template (PORT is substituted at runtime)
 COPY nginx.conf /etc/nginx/conf.d/default.conf.template

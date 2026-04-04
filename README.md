@@ -1,6 +1,6 @@
 # FaithMap
 
-Interactive world map visualizing global religious demographics across 133+ countries. Built with SvelteKit, D3.js, Chart.js, and TailwindCSS.
+Interactive world map visualizing global religious demographics across 133+ countries. Built with React, D3.js, Chart.js, and TailwindCSS.
 
 ---
 
@@ -20,11 +20,11 @@ Interactive world map visualizing global religious demographics across 133+ coun
 
 | Layer | Technology |
 |-------|-----------|
-| Frontend | SvelteKit 2, Svelte 4 |
+| Frontend | React 18 |
 | Map | D3.js 7, TopoJSON |
 | Charts | Chart.js 4 |
 | Styling | TailwindCSS 3 |
-| Build | Vite 5, `@sveltejs/adapter-static` |
+| Build | Vite 5 |
 | Serving | Nginx (Docker) or any static host |
 | Data | Python 3, pandas — Pew Research Global Religious Futures |
 
@@ -39,6 +39,7 @@ No Node.js or npm needed.
 ```bash
 git clone https://github.com/your-username/faithmap.git
 cd faithmap
+cp .env.example .env   # optional: edit HOST_PORT if 3000 is taken
 docker compose up --build
 ```
 
@@ -54,42 +55,48 @@ docker compose up --build
 
 ### Option 2: Local Development
 
-**1. Download the TopoJSON world map**
+**1. Install dependencies**
 
 ```bash
-curl -sL "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json" -o static/world-110m.json
-```
-
-**2. Install dependencies**
-
-```bash
-pip install pandas numpy
 npm install
 ```
 
-**3. (Optional) Regenerate data from CSV**
+**2. (Optional) Regenerate data from CSV**
 
 Place a Pew Research CSV in `data/raw/`, then run:
 
 ```bash
+pip install pandas numpy
 python3 pipeline/clean.py
 ```
 
 If no CSV is present, the pipeline falls back to embedded 2020 Pew Research estimates automatically.
 
-**4. Start development server**
+**3. Start development server**
 
 ```bash
 npm run dev
 # Open http://localhost:5173
 ```
 
-**5. Production build**
+**4. Production build**
 
 ```bash
 npm run build
 npm run preview   # preview at http://localhost:4173
 ```
+
+---
+
+## Environment Variables
+
+Copy `.env.example` to `.env` and adjust as needed.
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `HOST_PORT` | `3000` | Host port for Docker Compose |
+
+These variables are only used by Docker Compose for local development. Render.com and other platforms manage their own port binding via `render.yaml`.
 
 ---
 
@@ -112,21 +119,19 @@ Files are written to both `data/processed/` and `static/`. Column names are matc
 ```
 FaithMap/
 ├── src/
-│   ├── routes/
-│   │   ├── +page.svelte          Main layout
-│   │   └── +page.js              Data load function
-│   ├── lib/
-│   │   ├── components/
-│   │   │   ├── WorldMap.svelte   D3 choropleth map (zoomable)
-│   │   │   ├── GlobalBars.svelte Chart.js horizontal bar chart
-│   │   │   ├── CountryCard.svelte Country detail panel
-│   │   │   ├── RegionFilter.svelte Region pill buttons
-│   │   │   └── Header.svelte     Sticky top bar
-│   │   ├── stores/
-│   │   │   └── mapStore.js       Svelte shared state
-│   │   └── constants/
-│   │       └── religions.js      Color palette + formatPop helper
-│   └── app.css                   Global styles (Tailwind + CSS vars)
+│   ├── App.jsx                   Root layout — fetches data, renders panels
+│   ├── main.jsx                  React entry point
+│   ├── index.css                 Global styles (Tailwind + CSS vars)
+│   ├── components/
+│   │   ├── WorldMap.jsx          D3 choropleth map (zoomable)
+│   │   ├── GlobalBars.jsx        Chart.js horizontal bar chart
+│   │   ├── CountryCard.jsx       Country detail panel
+│   │   ├── RegionFilter.jsx      Region pill buttons
+│   │   └── Header.jsx            Sticky top bar
+│   ├── context/
+│   │   └── MapContext.jsx        React context — shared app state
+│   └── constants/
+│       └── religions.js          Color palette + formatPop helper
 ├── static/
 │   ├── world-110m.json           TopoJSON world map
 │   ├── countries.json            Per-country religion data
@@ -136,11 +141,11 @@ FaithMap/
 │   └── clean.py                  Python data processing script
 ├── data/
 │   ├── raw/                      (gitignored) Raw Pew Research CSV
-│   └── processed/                Generated JSON files
+│   └── processed/                (gitignored) Generated JSON files
+├── .env.example                  Environment variable template
 ├── Dockerfile
 ├── docker-compose.yml
-├── nginx.conf
-└── SETUP.md                      Detailed setup guide
+└── nginx.conf
 ```
 
 ---
@@ -161,17 +166,20 @@ FaithMap/
 
 ## Deployment
 
-The `build/` folder is a standard static site deployable anywhere:
+The `dist/` folder is a standard static site deployable anywhere.
+
+**Docker / Render.com**
+Configured via `render.yaml` — push to your repo and Render will build and deploy automatically.
+
+**Netlify / Vercel**
+- Build command: `npm run build`
+- Publish directory: `dist`
 
 **GitHub Pages**
 ```bash
 npm run build
-# Push build/ to a gh-pages branch, or configure Pages to use /build
+# Push dist/ to a gh-pages branch, or configure Pages to use /dist
 ```
-
-**Netlify / Vercel**
-- Build command: `npm run build`
-- Publish directory: `build`
 
 ---
 
@@ -190,10 +198,13 @@ python3 pipeline/clean.py
 ```
 
 **`world-110m.json` missing**
-Re-run the curl command from the setup steps above.
+```bash
+curl -sL "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json" -o static/world-110m.json
+```
 
 **Port already in use**
-Vite auto-increments to the next available port (e.g. 5174). Check terminal output for the actual URL.
+Edit `.env` and change `HOST_PORT` to a free port, then restart Docker Compose.
+Vite dev server auto-increments (e.g. 5174) — check terminal output for the actual URL.
 
 ---
 

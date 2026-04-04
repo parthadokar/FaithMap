@@ -1,9 +1,9 @@
 node_modules/
-build/
-.svelte-kit/
+dist/
 .git/
 *.md
 data/raw/
+data/processed/
 pipeline/__pycache__/
 *.pyc
 .env
